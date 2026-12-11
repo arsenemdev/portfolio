@@ -1,353 +1,563 @@
 <!doctype html>
 <html lang="fr">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <link
-      rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      rel="stylesheet"
     />
-    <title>Arsenemdev - Juriste & Développeur</title>
-    <link rel="stylesheet" href="css/style.css" />
-    <link rel="icon" type="image/png" href="images/fiction.png" />
+    <title>Arsenemdev - Juriste &amp; Développeur</title>
+    <link href="css/style.css" rel="stylesheet" />
+    <link href="images/icone-droit.png" rel="icon" type="image/png" />
   </head>
   <body>
     <div class="progress-bar" id="progress-bar"></div>
-
     <!-- HEADER -->
     <header class="header">
       <div class="header_content">
-        <div class="logo">
-          <img src="images/fiction.png" alt="Logo Arsenemdev" />
-          <span>ARSÈNE MICHEL ADJA</span>
-        </div>
+        <a aria-label="Accueil Arsenemdev" class="logo" href="#accueil">
+          <img alt="Logo Arsenemdev" src="images/icone-droit.png" />
+          <span> ARSENEMDEV </span>
+        </a>
         <div class="slogan">
-          <h1>Juriste & Développeur</h1>
-          <p>
-            <i class="fas fa-code"></i> Droit du numérique & solutions digitales
-          </p>
+          <p>JURISTE · NUMÉRIQUE · INNOVATION</p>
         </div>
+        <a class="header-cta" href="#contact"> Me contacter </a>
       </div>
     </header>
-
     <!-- NAVIGATION -->
-    <nav class="nav">
+    <nav aria-label="Navigation principale" class="nav">
       <ul>
         <li>
-          <a href="#accueil" title="Accueil"><i class="fas fa-house"></i></a>
+          <a aria-current="page" href="#accueil"> Accueil </a>
         </li>
         <li>
-          <a href="#apropos" title="À propos"><i class="fas fa-user"></i></a>
+          <a href="#apropos"> À propos </a>
         </li>
         <li>
-          <a href="#portfolio" title="Projets"
-            ><i class="fas fa-briefcase"></i
-          ></a>
+          <a href="#competences"> Expertises </a>
         </li>
         <li>
-          <a href="#competences" title="Compétences"
-            ><i class="fas fa-lightbulb"></i
-          ></a>
+          <a href="#portfolio"> Projets </a>
         </li>
         <li>
-          <a href="#blog-temoignages" title="Blog"
-            ><i class="fas fa-pen-nib"></i
-          ></a>
+          <a href="#blog-temoignages"> Réflexions </a>
         </li>
         <li>
-          <a href="#contact" title="Contact"><i class="fas fa-envelope"></i></a>
+          <a href="#contact"> Contact </a>
         </li>
       </ul>
     </nav>
-
     <!-- ACCUEIL -->
-    <section id="accueil">
-      <div class="intro-text">
-        <h2>Construire des solutions numériques pour le droit de demain</h2>
-        <p>
-          <i class="fas fa-code"></i> Développement web &nbsp; | &nbsp;
-          <i class="fas fa-scale-balanced"></i> Droit du numérique &nbsp; |
-          &nbsp; <i class="fas fa-lightbulb"></i> Innovation
-        </p>
-        <a href="#portfolio" class="cta-button"
-          >Voir mes projets <i class="fas fa-arrow-right"></i
-        ></a>
+    <section class="hero" id="accueil">
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="hero-eyebrow">
+            <span class="hero-indicator"> </span>
+            BIENVENUE DANS MON UNIVERS
+          </p>
+          <h1>
+            À la croisée du
+            <span> droit </span>
+            et du numérique.
+          </h1>
+          <p class="hero-description">
+            Juriste de formation, je m'intéresse aux technologies numériques, à
+            l'intelligence artificielle et aux solutions qui facilitent l'accès
+            à l'information et au savoir.
+          </p>
+          <p class="hero-signature">Comprendre. Concevoir. Transmettre.</p>
+          <div class="hero-actions">
+            <a class="cta-button" href="#portfolio">
+              Découvrir mes projets
+              <i class="fas fa-arrow-right"> </i>
+            </a>
+            <a class="hero-secondary-link" href="#apropos">
+              Découvrir mon parcours
+            </a>
+          </div>
+        </div>
+
+        <a class="hero-scroll" href="#apropos">
+          <span> Défiler pour découvrir </span>
+          <i class="fas fa-arrow-down"> </i>
+        </a>
       </div>
     </section>
-
     <!-- À PROPOS -->
     <section id="apropos">
       <div class="apropos_content">
-        <img src="images/arsene.png" alt="Photo de profil Arsenemdev" />
+        <div class="apropos-photo">
+          <img src="images/michel-ia.png" alt="Portrait d'Arsène Michel Adja" />
+        </div>
         <div class="texte">
-          <h2><i class="fa fa-user"></i> Qui suis-je ?</h2>
+          <h2>À propos de <span>moi</span></h2>
+
           <p>
-            Je suis juriste passionné par le numérique. Je me forme au
-            développement web pour créer des solutions innovantes au croisement
-            du droit et de la technologie.
+            Diplômé en droit privé, je possède une expérience en assistance
+            juridique et administrative. Mon parcours m'a permis de développer
+            des compétences en recherche juridique, rédaction d'actes, suivi de
+            dossiers et gestion administrative.
           </p>
-          <p>
-            Mon objectif est de devenir un acteur de la transformation digitale
-            dans le monde juridique africain.
-          </p>
+
+          <details class="apropos-details">
+            <summary>Voir plus</summary>
+
+            <div class="apropos-more">
+              <p>
+                En parallèle, je développe mes connaissances dans les
+                technologies numériques, l'intelligence artificielle et la
+                conception de solutions web. Je m'intéresse particulièrement aux
+                usages de ces outils dans les domaines juridique et
+                administratif.
+              </p>
+
+              <p>
+                Mon ambition est de contribuer à la transformation numérique des
+                pratiques professionnelles, notamment en Afrique, en faisant
+                dialoguer expertise juridique, innovation et technologie.
+              </p>
+            </div>
+          </details>
+
+          <a href="#contact" class="apropos-button">
+            Me contacter
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="apropos-quote">
+          <span class="quote-mark">“</span>
+          <blockquote>
+            L'innovation n'a de valeur que si elle sert l'humain.
+          </blockquote>
+          <p>— Arsenemdev</p>
         </div>
       </div>
     </section>
-
     <!-- === SECTION PORTFOLIO AVEC LIGHTBOX === -->
+    <!-- PROJETS -->
+
+    <!-- PROJETS -->
     <section id="portfolio">
-      <h2><i class="fas fa-code"></i> Mes premiers projets</h2>
+      <div class="portfolio-header">
+        <span class="section-label">MON TRAVAIL</span>
+        <h2>Projets <span>& réalisations</span></h2>
+        <p>
+          Découvrez les projets réalisés au fil de mon apprentissage et de mon
+          parcours professionnel.
+        </p>
+      </div>
 
-      <div class="grid-projets">
-        <!-- Projet 1 -->
-        <div class="projet-card">
-          <img src="images/formulaire.jpg" alt="Projet 1" />
-          <h3>Formulaire de contacts</h3>
-          <p>
-            Marquette d'un formulaire de contatcts pour le renseignements
-            d'infomations personnelles.
-          </p>
+      <!-- CATÉGORIE 1 : PROJETS D'APPRENTISSAGE -->
+      <div class="portfolio-category">
+        <h3 class="category-title">Projets d'apprentissage</h3>
+
+        <p class="category-description">
+          Travaux pratiques, maquettes et expérimentations réalisés dans le
+          cadre de mon apprentissage.
+        </p>
+
+        <div class="grid-projets">
+          <article class="projet-card">
+            <span class="projet-badge apprentissage">
+              Projet d'apprentissage
+            </span>
+
+            <img
+              src="images/long-projet.png"
+              alt="Aperçu du site vitrine d'hébergement"
+            />
+
+            <h3>Site vitrine d'hébergement</h3>
+
+            <p>
+              Première maquette web réalisée dans le cadre de mon apprentissage
+              du développement web. Elle présente une offre d'hébergement à
+              travers une interface statique organisée en plusieurs sections.
+            </p>
+
+            <div class="projet-technologies">
+              <span>HTML5</span>
+              <span>CSS3</span>
+            </div>
+
+            <p class="projet-note">
+              Démonstration visuelle — aucune réservation en ligne intégrée.
+            </p>
+          </article>
+
+          <article class="projet-card">
+            <span class="projet-badge apprentissage">
+              Projet d'apprentissage
+            </span>
+
+            <img
+              src="images/projet-produit.png"
+              alt="Aperçu d'un Formulaire de contact"
+            />
+
+            <h3>Formulaire de contact</h3>
+
+            <p>
+              deuxième maquette web réalisée dans le cadre de mon apprentissage
+              du développement web. Elle présente un studio de produit digitaux
+              à travers une interface statique organisée en une section.
+            </p>
+
+            <div class="projet-technologies">
+              <span>HTML5</span>
+              <span>CSS3</span>
+            </div>
+
+            <p class="projet-note">
+              Démonstration visuelle — aucune réservation en ligne intégrée.
+            </p>
+          </article>
+        </div>
+      </div>
+
+      <!-- CATÉGORIE 2 : PROJETS PROFESSIONNELS -->
+      <div class="portfolio-category">
+        <h3 class="category-title">Projets professionnels</h3>
+
+        <p class="category-description">
+          Réalisations concrètes, projets personnels aboutis et solutions
+          numériques développées pour répondre à des besoins réels.
+        </p>
+
+        <div class="grid-projets">
+          <!-- Les futurs projets professionnels seront ajoutés ici. -->
         </div>
 
-        <!-- Projet 2 -->
-        <div class="projet-card">
-          <img src="images/legaltech.jpg" alt="Projet 2" />
-          <h3>Landing page LegalTech</h3>
-          <p>
-            Une marquette responsive d'une startup juridique fictive et moderne.
-          </p>
-        </div>
-
-        <!-- Projet 3 -->
-        <div class="projet-card">
-          <img src="images/long-projet.png" alt="Projet 3" />
-          <h3>Marquette avec plusieurs sections</h3>
-          <p>Une création illustrant mon évolution en HTML/CSS</p>
-        </div>
-
-        <!-- Projet 4 -->
-        <div class="projet-card">
-          <img src="images/rgpd.jpg" alt="Projet 4" />
-          <h3>Marquette d’analyse RGPD</h3>
-          <p>
-            Un design fictif pour visualiser les 6 étapes pour être en
-            conformité avec le RGPD.
-          </p>
-        </div>
-
-        <!-- Projet 5 -->
-        <div class="projet-card">
-          <img src="images/legaladvisor.jpg" alt="Projet 5" />
-          <h3>Maquette LegalAdvisor</h3>
-          <p>
-            Prototype de page de consultation juridique en ligne avec chatbot
-            intégré.
-          </p>
-        </div>
-
-        <!-- Projet 6 -->
-        <div class="projet-card">
-          <img src="images/accessibilite.jpg" alt="Projet 6" />
-          <h3>Droit du numérique</h3>
-          <p>
-            Présentation d'une marquette détaillant les bénéfices de
-            l'accessibilité numérique.
-          </p>
-        </div>
+        <p class="portfolio-empty">
+          De nouvelles réalisations seront présentées prochainement.
+        </p>
       </div>
     </section>
 
     <!-- === LIGHTBOX === -->
-    <div id="lightbox" class="lightbox">
-      <span class="close">&times;</span>
+    <div class="lightbox" id="lightbox">
+      <span class="close">×</span>
       <div class="lightbox-content">
-        <img id="lightbox-img" src="" alt="Aperçu projet" />
+        <img alt="Aperçu projet" id="lightbox-img" src="" />
       </div>
     </div>
 
-    <!-- COMPÉTENCES -->
+    <!-- EXPERTISES -->
     <section id="competences">
-      <h2><i class="fas fa-tools"></i> Compétences principales</h2>
+      <div class="expertises-layout">
+        <div class="expertises-intro">
+          <span class="expertises-label">MON PROFIL PROFESSIONNEL</span>
+          <h2>Mes <span>expertises</span></h2>
 
-      <p class="skills-intro">
-        Voici un aperçu de mes compétences essentielles. Pour découvrir
-        l’ensemble de mon profil, vous pouvez consulter mon CV complet
-        ci-dessous.
-      </p>
+          <p>
+            À la croisée du droit, de l'administration et des technologies
+            numériques.
+          </p>
 
-      <div class="skills">
-        <div class="skill-card">
-          <h3>Compétences techniques</h3>
-          <ul>
-            <li>Rédaction des actes juridiques</li>
-            <li>Assistance Judiciaire</li>
-            <li>HTML5 & CSS3</li>
-            <li>Responsive Design</li>
-            <li>Maîtrise du pack office & GitHub</li>
-            <li>Notions en droit du numérique</li>
-            <li>Vision LegalTech</li>
-            <li>Montage vidéo</li>
-          </ul>
+          <a class="cv-button" download href="images/CV-Arsenemdev.pdf">
+            <i class="fas fa-download"></i>
+            Télécharger mon CV
+          </a>
         </div>
 
-        <div class="skill-card">
-          <h3>Compétences humaines</h3>
-          <ul>
-            <li>Réactif et Curieux</li>
-            <li>Créatif & Méthodique</li>
-            <li>Esprit d'équipe</li>
-            <li>Organisation</li>
-          </ul>
+        <div class="expertises-content">
+          <div class="expertise-domain">
+            <i class="fas fa-scale-balanced"></i>
+            <div>
+              <h3>Juridique & administratif</h3>
+              <p>
+                Recherche juridique, rédaction d'actes, assistance juridique et
+                gestion de dossiers.
+              </p>
+            </div>
+          </div>
+
+          <div class="expertise-domain">
+            <i class="fas fa-laptop-code"></i>
+            <div>
+              <h3>Numérique & création</h3>
+              <p>Développement web, design graphique et montage vidéo.</p>
+
+              <div class="expertise-tools">
+                <div class="tool-item">
+                  <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+                    alt="HTML5"
+                  />
+                  <span>HTML5</span>
+                </div>
+
+                <div class="tool-item">
+                  <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+                    alt="CSS3"
+                  />
+                  <span>CSS3</span>
+                </div>
+
+                <div class="tool-item">
+                  <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
+                    alt="GitHub"
+                  />
+                  <span>GitHub</span>
+                </div>
+
+                <div class="tool-item">
+                  <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg"
+                    alt="Canva"
+                  />
+                  <span>Canva</span>
+                </div>
+
+                <div class="tool-item">
+                  <img
+                    src="https://api.iconify.design/arcticons/capcut.svg?color=%23FFFFFF"
+                    alt="CapCut"
+                  />
+                  <span>CapCut</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="expertise-domain">
+            <i class="fas fa-lightbulb"></i>
+            <div>
+              <h3>Approche professionnelle</h3>
+              <p>
+                Organisation, créativité, méthode, curiosité et capacité
+                d'adaptation.
+              </p>
+            </div>
+          </div>
         </div>
       </div>
-
-      <a href="images/CV-Arsenemdev.pdf" class="cv-button" download>
-        <i class="fa fa-download"></i> Télécharger mon CV complet
-      </a>
     </section>
 
+    <!-- SECTION RÉFLEXIONS -->
     <section id="blog-temoignages">
-      <h2><i class="fas fa-comments"></i> Blog & Témoignages</h2>
-      <div class="content-wrapper">
-        <!-- BLOG À GAUCHE -->
-        <div class="blog">
-          <article>
-            <h3>Pourquoi un juriste doit comprendre le code ?</h3>
-            <p>
-              À l’ère de la transformation digitale, comprendre les langages
-              informatiques devient un atout stratégique pour les juristes.
-            </p>
-            <a href="#" class="cv-button" onclick="toggleContent(event, this)"
-              >Lire plus</a
-            >
-            <div class="hidden-content" style="display: none">
-              <p>
-                Ceux qui maîtrisent les bases du code peuvent dialoguer
-                efficacement avec les développeurs, sécuriser les systèmes
-                numériques et anticiper les nouveaux risques liés aux
-                technologies. Ce n’est plus un bonus, mais une nécessité
-                stratégique pour l’avenir de la profession juridique. Un juriste
-                qui comprend le code est mieux armé pour innover et protéger les
-                droits à l’ère numérique.
-              </p>
-            </div>
-          </article>
+      <div class="reflexions-layout">
+        <!-- INTRODUCTION À GAUCHE -->
+        <div class="reflexions-intro">
+          <span class="section-label">IDÉES · ANALYSES · PERSPECTIVES</span>
 
-          <article>
-            <h3>La révolution LegalTech en Afrique</h3>
-            <p>
-              Les legaltech africaines transforment progressivement le paysage
-              juridique. Comment et pourquoi ces changements ?
-            </p>
-            <a href="#" class="cv-button" onclick="toggleContent(event, this)"
-              >Lire plus</a
-            >
-            <div class="hidden-content" style="display: none">
-              <p>
-                Elles rendent le droit plus accessible aux citoyens en
-                digitalisant les services juridiques souvent lents et coûteux.
-                Grâce à elles, les démarches juridiques deviennent plus rapides,
-                plus transparentes et plus inclusives. Ce mouvement est un
-                levier de développement et de justice sociale. L’Afrique invente
-                ici sa propre vision d’un droit connecté à la réalité des
-                populations.
-              </p>
-            </div>
-          </article>
+          <h2>Mes <span>réflexions</span></h2>
+
+          <p>
+            Le droit et le numérique évoluent ensemble. Je partage ici mes
+            réflexions sur les transformations juridiques, les nouvelles
+            technologies et leurs réalités en Afrique.
+          </p>
+
+          <a href="blog.html" class="reflexions-link">
+            Explorer le blog
+            <i class="fas fa-arrow-right"></i>
+          </a>
         </div>
 
-        <!-- TÉMOIGNAGES À DROITE -->
-        <div class="temoignages">
-          <div class="temoignage-card">
-            <p>
-              “Arsène est un talent prometteur dans le domaine du droit
-              numérique. Sa curiosité et sa capacité à apprendre vite sont
-              impressionnantes.”
-            </p>
-            <span>– Mentor juridique</span>
-          </div>
-          <div class="temoignage-card">
-            <p>
-              “Grâce à son profil hybride, Arsène comprend nos enjeux techniques
-              tout en assurant une rigueur juridique irréprochable.”
-            </p>
-            <span>– Chef de projet LegalTech</span>
-          </div>
-          <div class="temoignage-card">
-            <p>
-              “Je recommande vivement Arsène pour son professionnalisme, sa
-              vision innovante du droit et sa passion communicative.”
-            </p>
-            <span>– Ancien collègue</span>
-          </div>
+        <!-- TROIS CARTES D'ARTICLES -->
+        <div class="reflexions-articles">
+          <article class="reflexion-card">
+            <div class="reflexion-image">
+              <img
+                src="images/article-juriste-code.png"
+                alt="Bureau juridique et outils de développement informatique"
+              />
+            </div>
+
+            <div class="reflexion-content">
+              <span class="reflexion-category">Droit & numérique</span>
+
+              <h3>Pourquoi un juriste doit comprendre le code ?</h3>
+
+              <p>
+                Comprendre les bases du développement informatique permet au
+                juriste de mieux appréhender les enjeux techniques et juridiques
+                du monde numérique.
+              </p>
+
+              <a href="article-juriste-code.html">
+                Découvrir le sujet
+                <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="reflexion-card">
+            <div class="reflexion-image">
+              <img
+                src="images/article-legaltech-civ.png"
+                alt="Illustration de la transformation numérique en Côte d'Ivoire"
+              />
+            </div>
+
+            <div class="reflexion-content">
+              <span class="reflexion-category">LegalTech en Afrique</span>
+
+              <h3>
+                La LegalTech en Côte d'Ivoire : enjeux, opportunités et réalités
+                du terrain
+              </h3>
+
+              <p>
+                Comment les technologies juridiques peuvent-elles répondre aux
+                besoins concrets des professionnels et des citoyens ivoiriens ?
+              </p>
+
+              <a href="article-legaltech-civ.html">
+                Découvrir le sujet
+                <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="reflexion-card">
+            <div class="reflexion-image">
+              <img
+                src="images/article-ia-droit.png"
+                alt="Illustration de l'intelligence artificielle appliquée au droit"
+              />
+            </div>
+
+            <div class="reflexion-content">
+              <span class="reflexion-category">Intelligence artificielle</span>
+
+              <h3>Intelligence artificielle et droit : quel équilibre ?</h3>
+
+              <p>
+                Entre innovation, responsabilité et protection des droits,
+                l'intelligence artificielle soulève de nouvelles questions pour
+                les professionnels du droit.
+              </p>
+
+              <a href="article-ia-droit.html">
+                Découvrir le sujet
+                <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
         </div>
       </div>
 
-      <!-- VIDÉO EN BAS -->
-      <div class="video-section">
-        <div class="video-wrapper">
-          <div class="video-cover">
-            <img src="images/video-cover.jpg" alt="Couverture vidéo" />
-          </div>
-          <video autoplay loop muted playsinline>
-            <source src="video/juriste-numerique.mp4" type="video/mp4" />
-            Votre navigateur ne supporte pas la lecture de vidéo HTML5.
-          </video>
+      <!-- BANDEAU VERS LE BLOG COMPLET -->
+      <div class="reflexions-footer">
+        <div>
+          <span class="section-label">POUR ALLER PLUS LOIN</span>
+          <h3>Le droit de demain se réfléchit aujourd'hui.</h3>
+          <p>Retrouvez l'ensemble de mes analyses et publications.</p>
         </div>
+
+        <a href="blog.html" class="reflexions-blog-button">
+          Toutes les publications
+          <i class="fas fa-arrow-right"></i>
+        </a>
       </div>
     </section>
 
     <!-- CONTACT -->
-
     <section id="contact">
       <div class="contact-wrapper">
         <!-- Infos de contact + icônes -->
         <div class="contact-info">
-          <h2><i class="fas fa-envelope"></i> Me contacter</h2>
+          <h2>
+            <i class="fas fa-envelope"> </i>
+            Me contacter
+          </h2>
           <p>
-            <i class="fas fa-at"></i> Email :
-            <a href="mailto:arsenemicheladja@gmail.com"
-              >arsenemicheladja@gmail.com</a
-            >
+            <i class="fas fa-at"> </i>
+            Email :
+            <a href="mailto:arsenemicheladja@gmail.com">
+              arsenemicheladja@gmail.com
+            </a>
           </p>
           <p>
-            <i class="fab fa-linkedin"></i> LinkedIn :
-            <a href="https://linkedin.com/in/arsenemdev" target="_blank"
-              >arsenemdev</a
+            <i class="fab fa-linkedin"> </i>
+            LinkedIn :
+            <a
+              href="https://www.linkedin.com/in/arseneiadroit/"
+              rel="noopener noreferrer"
+              target="_blank"
             >
+              arseneiadroit
+            </a>
           </p>
           <p>
-            <i class="fab fa-github"></i> GitHub :
-            <a href="https://arsenemdev.github.io/" target="_blank"
-              >arsenemdev.github.io</a
+            <i class="fab fa-github"> </i>
+            GitHub :
+            <a
+              href="https://github.com/arsenemdev/portfolio"
+              rel="noopener noreferrer"
+              target="_blank"
             >
+              github.com/arsenemdev/portfolio
+            </a>
           </p>
           <p>
-            <i class="fab fa-facebook"></i> Facebook :
-            <a href="https://www.facebook.com/arsenemdev" target="_blank"
-              >arsenemdev</a
+            <i class="fab fa-facebook"> </i>
+            Facebook :
+            <a
+              href="https://www.facebook.com/arsene.droit.ia"
+              rel="noopener noreferrer"
+              target="_blank"
             >
+              arseneiadroit
+            </a>
           </p>
           <div class="social-icons">
-            <a href="https://linkedin.com/in/arsenemdev" target="_blank"
-              ><i class="fab fa-linkedin"></i
-            ></a>
-            <a href="https://github.com/arsenemdev" target="_blank"
-              ><i class="fab fa-github"></i
-            ></a>
-            <a href="https://facebook.com/arsenemdev" target="_blank"
-              ><i class="fab fa-facebook"></i
-            ></a>
+            <a
+              href="https://www.linkedin.com/in/arseneiadroit/"
+              target="_blank"
+            >
+              <i class="fab fa-linkedin"> </i>
+            </a>
+            <a href="https://github.com/arsenemdev" target="_blank">
+              <i class="fab fa-github"> </i>
+            </a>
+            <a href="https://www.facebook.com/arsene.droit.ia" target="_blank">
+              <i class="fab fa-facebook"> </i>
+            </a>
+            <a href="https://www.tiktok.com/@arsene.ia.droit" target="_blank">
+              <i class="fab fa-tiktok"> </i>
+            </a>
+            <a href="https://www.youtube.com/@arseneiadroit" target="_blank">
+              <i class="fab fa-youtube"> </i>
+            </a>
+            <a
+              href="https://www.instagram.com/arsene.ia.droit/"
+              target="_blank"
+            >
+              <i class="fab fa-instagram"> </i>
+            </a>
           </div>
         </div>
 
         <!-- Formulaire de contact -->
         <form class="contact-form" onsubmit="return handleSubmit(event);">
-          <input type="text" placeholder="Votre nom" required />
-          <input type="email" placeholder="Votre email" required />
-          <textarea placeholder="Votre message" required></textarea>
+          <input
+            name="user_name"
+            placeholder="Votre nom"
+            required=""
+            type="text"
+          />
+          <input
+            name="user_email"
+            placeholder="Votre email"
+            required=""
+            type="email"
+          />
+          <textarea
+            name="message"
+            placeholder="Votre message"
+            required=""
+          ></textarea>
           <button type="submit">
-            <i class="fas fa-paper-plane"></i> Envoyer
+            <i class="fas fa-paper-plane"> </i>
+            Envoyer
           </button>
           <p class="success-msg" style="display: none">
             Message envoyé avec succès !
@@ -355,11 +565,9 @@
         </form>
       </div>
     </section>
-
     <footer>
-      <p>&copy; 2025 Arsenemdev. Tous droits réservés.</p>
+      <p>© 2026 Arsenemdev. Tous droits réservés.</p>
     </footer>
-
     <script>
       // ===== Barre de progression en haut =====
       window.addEventListener("scroll", () => {
@@ -402,7 +610,6 @@
         }
       }
     </script>
-
     <!-- === SCRIPT LIGHTBOX === -->
     <!--Ouvrir l’image cliquée dans la lightbox -->
     <script>
@@ -432,7 +639,6 @@
         });
       });
     </script>
-
     <script>
       window.onload = function () {
         const videoWrapper = document.querySelector(".video-wrapper");
@@ -457,16 +663,41 @@
         observer.observe(videoWrapper);
       };
     </script>
-
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
     <script>
-      function handleSubmit(event) {
+      emailjs.init({
+        publicKey: "AehpM1DGRNhb9bUw7",
+      });
+      async function handleSubmit(event) {
         event.preventDefault();
-        const successMsg = document.querySelector(".success-msg");
-        successMsg.style.display = "block";
-        setTimeout(() => {
-          successMsg.style.display = "none";
-        }, 3000);
-        event.target.reset();
+
+        const form = event.target;
+        const successMsg = form.querySelector(".success-msg");
+        const submitButton = form.querySelector('button[type="submit"]');
+
+        submitButton.disabled = true;
+        successMsg.style.display = "none";
+
+        try {
+          await emailjs.sendForm(
+            "service_gmail_arsene",
+            "template_u56ql1i",
+            form,
+          );
+
+          successMsg.textContent = "Message envoyé avec succès !";
+          successMsg.style.display = "block";
+          form.reset();
+        } catch (error) {
+          console.error("Erreur EmailJS :", error);
+
+          successMsg.textContent =
+            "Une erreur est survenue. Veuillez réessayer.";
+          successMsg.style.display = "block";
+        } finally {
+          submitButton.disabled = false;
+        }
+
         return false;
       }
     </script>
