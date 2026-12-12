@@ -1,8 +1,13 @@
 # ✨ ARSENEMDEV — Portfolio personnel
 
-\<p align="center"> \<img src="[https://img.shields.io/badge/PORTFOLIO-PERSONNEL-0B1020?style=for-the-badge&labelColor=111827](https://img.shields.io/badge/PORTFOLIO-PERSONNEL-0B1020?style=for-the-badge&labelColor=111827)" alt="Portfolio personnel"> \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)" alt="HTML5"> \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)" alt="CSS3"> \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)" alt="JavaScript"> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/PORTFOLIO-PERSONNEL-0B1020?style=for-the-badge&labelColor=111827" alt="Portfolio personnel">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+</p>
 
-\<p align="center"> \<strong>DROIT · INTELLIGENCE ARTIFICIELLE · TECHNOLOGIES · DÉVELOPPEMENT WEB\</strong> \</p>
+<p align="center"> \<strong>DROIT · INTELLIGENCE ARTIFICIELLE · TECHNOLOGIES · DÉVELOPPEMENT WEB\</strong> </p>
 
 ---
 
@@ -36,7 +41,13 @@ Plus qu'une simple vitrine, ce portfolio représente un espace de présentation,
 
 ## 🛠️ Technologies utilisées
 
-\<p> \<img src="[https://img.shields.io/badge/HTML5-Structure-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-Structure-E34F26?style=flat-square&logo=html5&logoColor=white)" alt="HTML5"> \<img src="[https://img.shields.io/badge/CSS3-Design-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-Design-1572B6?style=flat-square&logo=css3&logoColor=white)" alt="CSS3"> \<img src="[https://img.shields.io/badge/JavaScript-Interactions-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-Interactions-F7DF1E?style=flat-square&logo=javascript&logoColor=black)" alt="JavaScript"> \<img src="[https://img.shields.io/badge/Git-Version_Control-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-Version_Control-F05032?style=flat-square&logo=git&logoColor=white)" alt="Git"> \<img src="[https://img.shields.io/badge/GitHub-Code_Repository-181717?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Code_Repository-181717?style=flat-square&logo=github&logoColor=white)" alt="GitHub"> \</p>
+<p>
+  <img src="https://img.shields.io/badge/HTML5-Structure-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-Design-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-Interactions-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Git-Version_Control-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-Code_Repository-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+</p>
 
 - **HTML5** : structure sémantique des pages.
 - **CSS3** : mise en page, animations, transitions et responsive design.
@@ -80,10 +91,10 @@ Juriste de formation, passionné par le droit, l'intelligence artificielle, la L
 
 ---
 
-\<p align="center">
-&#x20; \<strong>⚡ Apprendre · Expérimenter · Construire · Innover\</strong>
-\</p>
+<p align="center">
+  <strong>⚡ Apprendre · Expérimenter · Construire · Innover</strong>
+</p>
 
-\<p align="center">
-&#x20; \<em>À la rencontre du droit et des technologies de demain.\</em>
-\</p>
+<p align="center">
+  <em>À la rencontre du droit et des technologies de demain.</em>
+</p>
